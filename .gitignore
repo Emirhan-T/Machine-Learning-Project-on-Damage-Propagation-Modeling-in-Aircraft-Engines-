@@ -1,0 +1,12 @@
+.venv/
+venv/
+.idea/
+.vscode/
+.publish-repo/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+.env.*
+*.log
